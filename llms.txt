@@ -1,0 +1,19 @@
+# stable-creator-course-experiment-java
+
+> A Java course delivery example with stable creator experiment assignment and a clear cutover path.
+
+## What this repository proves
+
+User outcome: A focused Java service that turns a stable learner assignment into a concrete course delivery plan.
+Use case: creator-course-ab-testing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `GET /v1/flags/get_value/{key}`
+
+Infrai capabilities used: flags.get_value, auth.user.get
+Runnable entry points: see README.md
+Verification sources: `src/test/java/learning/CreatorExperimentServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
